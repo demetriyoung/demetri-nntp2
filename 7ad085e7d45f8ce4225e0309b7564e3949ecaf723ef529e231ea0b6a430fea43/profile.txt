@@ -1,0 +1,8 @@
+sig: d9ac7076bfa7db2ce0bb1a0a4175a3d099d41fa0cd46d773ebf1f553498e9f6118b8cddbb02688b58b1143ded970e682a7d9709450eda26ebad029aecdad5004
+nntp2: 1
+author: 7ad085e7d45f8ce4225e0309b7564e3949ecaf723ef529e231ea0b6a430fea43
+handle: demetri
+updated: 2026-12-15T05:04:15Z
+connection: key=7e01423a74408494259fafb1873c585aadf34255f622dd25706476cb7125032e type=pull location=https://github.com/facetcounter/facetcounter-nntp2.git handle=facetcounter
+
+i am a hacker. im hacking you
